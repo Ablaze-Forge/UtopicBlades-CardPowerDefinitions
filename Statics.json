@@ -1,0 +1,9 @@
+{
+  "UnitHP:n": "1",
+  "UnitDamage:n": "[UnitHP:n]",
+  "UnitHeal:n": "[UnitHP:n] * 0.95",
+  "PlayerArmorValue:n": "0.5",
+  "Draw:n": "5",
+  "Discard:n": "[Draw:n]",
+  "MinSPEfficiency:n": "0.9"
+}

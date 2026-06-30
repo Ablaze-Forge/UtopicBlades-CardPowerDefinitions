@@ -1,0 +1,4 @@
+{
+  "PlayerDamage:n": "([_SPValue:n] + [PlayerArmorValue:n] * [_ArmorPerSP:n]) / (1 + [_ArmorPerSP:n])",
+  "PlayerHeal:n": "[PlayerDamage:n]"
+}

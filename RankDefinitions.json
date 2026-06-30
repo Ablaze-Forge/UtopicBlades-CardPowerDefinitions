@@ -1,0 +1,56 @@
+{
+  "Rank0": {
+    "_SPValue:n": "[Rank&[CurrentRank:n]&_SPValue:n]",
+    "_UnitConvocation:n": "[Rank&[CurrentRank:n]&_UnitConvocation:n]",
+    "_RankBonus:n": "[Rank&[CurrentRank:n]&_RankBonus:n]",
+    "_ArmorPerSP:n": "[Rank&[CurrentRank:n]&_ArmorPerSP:n]"
+  },
+  "Rank1": {
+    "SPValue:n": "10",
+    "UnitConvocation:n": "4",
+    "RankBonus:n": "0",
+    "ArmorPerSP:n": "1.7"
+  },
+  "Rank2": {
+    "SPValue:n": "11.75",
+    "UnitConvocation:n": "5",
+    "RankBonus:n": "1",
+    "ArmorPerSP:n": "2"
+  },
+  "Rank3": {
+    "SPValue:n": "13.75",
+    "UnitConvocation:n": "6",
+    "RankBonus:n": "2",
+    "ArmorPerSP:n": "2.5"
+  },
+  "Rank4": {
+    "SPValue:n": "16",
+    "UnitConvocation:n": "8",
+    "RankBonus:n": "3",
+    "ArmorPerSP:n": "3"
+  },
+  "Rank5": {
+    "SPValue:n": "18.75",
+    "UnitConvocation:n": "11",
+    "RankBonus:n": "5",
+    "ArmorPerSP:n": "4"
+  },
+  "Rank6": {
+    "SPValue:n": "22",
+    "UnitConvocation:n": "15",
+    "RankBonus:n": "7",
+    "ArmorPerSP:n": "5.5"
+  },
+  "Rank7": {
+    "SPValue:n": "25.75",
+    "UnitConvocation:n": "20",
+    "RankBonus:n": "9",
+    "ArmorPerSP:n": "8"
+  },
+  "Rank8": {
+    "SPValue:n": "30",
+    "UnitConvocation:n": "27",
+    "RankBonus:n": "12",
+    "ArmorPerSP:n": "14"
+  }
+}
